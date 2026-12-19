@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gp-sqlite-database"
+version = "0.1.0"
+description = "Wrapper SQLite minimale con transazioni e sola lettura"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["sqlite_database"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

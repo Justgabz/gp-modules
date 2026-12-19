@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gp-market-store"
+version = "0.1.0"
+description = "Repository SQLite per valutazioni, annunci e occasioni di un mercato"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["market_store"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

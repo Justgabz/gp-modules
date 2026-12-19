@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gp-title-lookup"
+version = "0.1.0"
+description = "Risoluzione titolo -> ISBN via Google Books e Open Library con cache su disco"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31"]
+
+[tool.setuptools]
+py-modules = ["title_lookup"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gp-rate-limit"
+version = "0.1.0"
+description = "Throttle adattivo senza dipendenze per client di rete"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["rate_limit"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

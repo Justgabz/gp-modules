@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gp-product-lookup"
+version = "0.1.0"
+description = "Risoluzione titolo prodotto da EAN/ISBN/UPC con provider iniettabile"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31"]
+
+[tool.setuptools]
+py-modules = ["product_lookup"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

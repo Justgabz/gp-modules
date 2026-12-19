@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gp-vinted-scraper"
+version = "0.1.0"
+description = "Scraper di annunci Vinted con paginazione e client iniettabile"
+requires-python = ">=3.11"
+dependencies = ["vinted-scraper>=5.0"]
+
+[tool.setuptools]
+py-modules = ["vinted"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

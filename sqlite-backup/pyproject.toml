@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gp-sqlite-backup"
+version = "0.1.0"
+description = "Backup coerenti di database SQLite con l'API di SQLite"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+py-modules = ["sqlite_backup"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
